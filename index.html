@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="heading">
+        <h1 class="heading1">Stopwatch</h1>
+        <div class="app">
+          <div class="panel display">
+            <div class="time" id="time">00:00:00</div>
+            <div class="controls">
+              <button id="start" class="btn primary">Start</button>
+              <button id="stop" class="btn warn">Stop</button>
+              <button id="reset" class="btn ghost">Reset</button>
+              <button id="lap" class="btn">Lap</button>
+            </div>
+            <div
+              id="running-indicator"
+              class="running-ring"
+              style="display: none"
+            ></div>
+          </div>
+          <div class="right">
+            <div class="panel">
+              <div class="topbar">
+                <div class="title">Laps</div>
+              </div>
+              <div id="laps" class="laps"></div>
+            </div>
+          </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
